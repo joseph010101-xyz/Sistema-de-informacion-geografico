@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37301.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapControlApplication3", "MapControlApplication3\MapControlApplication3.csproj", "{3451A40E-ACCC-4247-8894-619EFB4369BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3451A40E-ACCC-4247-8894-619EFB4369BC}.Debug|x86.ActiveCfg = Debug|x86
+		{3451A40E-ACCC-4247-8894-619EFB4369BC}.Debug|x86.Build.0 = Debug|x86
+		{3451A40E-ACCC-4247-8894-619EFB4369BC}.Release|x86.ActiveCfg = Release|x86
+		{3451A40E-ACCC-4247-8894-619EFB4369BC}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0AA5C756-F72D-462E-B9D2-B6A9AF487AA3}
+	EndGlobalSection
+EndGlobal

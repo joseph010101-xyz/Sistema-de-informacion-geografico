@@ -1,0 +1,9 @@
+# Instaladores de software (no son parte del proyecto)
+ArcGIS.Desktop.10.8.2_English/
+ArcGIS 10.8 más ArcGisObjects Y VISUAL 2019/
+
+# Artefactos de compilación de Visual Studio
+bin/
+obj/
+*.user
+.vs/

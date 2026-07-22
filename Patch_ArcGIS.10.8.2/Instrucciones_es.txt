@@ -1,0 +1,10 @@
+:::::::::::::::::::: www.aportesingecivil.com ::::::::::::::::::::
+
+1. Instalación:
+   - Instale  ArcGIS Desktop y las extensiones que desea. Para instalar solo ejecture el setup de lo que desea instalar y
+     siga las indicaciones en pantalla hasta finalizar la instalación.
+
+2. Activación:
+   - Copie las carpetas (bin y bin64) del patch, en la carpeta de instalación [C:\Program Files (x86)\ArcGIS\Desktop10.8]
+
+================ Listo ===================

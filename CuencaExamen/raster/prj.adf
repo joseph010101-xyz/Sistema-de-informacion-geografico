@@ -1,0 +1,6 @@
+Projection    GEOGRAPHIC
+Datum         BOO
+Spheroid      INT1909
+Units         DD
+Zunits        NO
+Parameters    

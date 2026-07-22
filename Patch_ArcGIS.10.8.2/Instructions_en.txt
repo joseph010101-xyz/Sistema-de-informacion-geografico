@@ -1,0 +1,9 @@
+:::::::::::::::::::: www.aportesingecivil.com ::::::::::::::::::::
+
+1. Install:
+   - Unrar and install ArcGIS Desktop and extensions
+  
+2. Activate:
+   - Copy folders (bin and bin64) from patch, to the install dir [C:\Program Files (x86)\ArcGIS\Desktop10.8]
+
+================ Enjoy ========================
